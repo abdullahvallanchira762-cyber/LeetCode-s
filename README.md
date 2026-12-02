@@ -27,6 +27,7 @@ This repository contains my LeetCode journey, featuring solutions to coding chal
 ## Math
 |  |
 | ------- |
+| [0007-reverse-integer](https://github.com/abdullahvallanchira762-cyber/LeetCode-s/tree/master/0007-reverse-integer) |
 | [0029-divide-two-integers](https://github.com/abdullahvallanchira762-cyber/LeetCode-s/tree/master/0029-divide-two-integers) |
 | [0069-sqrtx](https://github.com/abdullahvallanchira762-cyber/LeetCode-s/tree/master/0069-sqrtx) |
 ## Bit Manipulation
