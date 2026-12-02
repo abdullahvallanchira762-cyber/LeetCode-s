@@ -42,4 +42,20 @@ This repository contains my LeetCode journey, featuring solutions to coding chal
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/abdullahvallanchira762-cyber/LeetCode-s/tree/master/0069-sqrtx) |
+## Stack
+|  |
+| ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/abdullahvallanchira762-cyber/LeetCode-s/tree/master/0094-binary-tree-inorder-traversal) |
+## Tree
+|  |
+| ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/abdullahvallanchira762-cyber/LeetCode-s/tree/master/0094-binary-tree-inorder-traversal) |
+## Depth-First Search
+|  |
+| ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/abdullahvallanchira762-cyber/LeetCode-s/tree/master/0094-binary-tree-inorder-traversal) |
+## Binary Tree
+|  |
+| ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/abdullahvallanchira762-cyber/LeetCode-s/tree/master/0094-binary-tree-inorder-traversal) |
 <!---LeetCode Topics End-->
