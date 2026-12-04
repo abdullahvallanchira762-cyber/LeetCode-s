@@ -16,6 +16,7 @@ This repository contains my LeetCode journey, featuring solutions to coding chal
 |  |
 | ------- |
 | [0160-intersection-of-two-linked-lists](https://github.com/abdullahvallanchira762-cyber/LeetCode-s/tree/master/0160-intersection-of-two-linked-lists) |
+| [0242-valid-anagram](https://github.com/abdullahvallanchira762-cyber/LeetCode-s/tree/master/0242-valid-anagram) |
 ## Two Pointers
 |  |
 | ------- |
@@ -24,6 +25,7 @@ This repository contains my LeetCode journey, featuring solutions to coding chal
 |  |
 | ------- |
 | [0058-length-of-last-word](https://github.com/abdullahvallanchira762-cyber/LeetCode-s/tree/master/0058-length-of-last-word) |
+| [0242-valid-anagram](https://github.com/abdullahvallanchira762-cyber/LeetCode-s/tree/master/0242-valid-anagram) |
 ## Math
 |  |
 | ------- |
@@ -58,4 +60,8 @@ This repository contains my LeetCode journey, featuring solutions to coding chal
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/abdullahvallanchira762-cyber/LeetCode-s/tree/master/0094-binary-tree-inorder-traversal) |
+## Sorting
+|  |
+| ------- |
+| [0242-valid-anagram](https://github.com/abdullahvallanchira762-cyber/LeetCode-s/tree/master/0242-valid-anagram) |
 <!---LeetCode Topics End-->
