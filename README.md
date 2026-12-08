@@ -17,6 +17,7 @@ This repository contains my LeetCode journey, featuring solutions to coding chal
 | ------- |
 | [0013-roman-to-integer](https://github.com/abdullahvallanchira762-cyber/LeetCode-s/tree/master/0013-roman-to-integer) |
 | [0160-intersection-of-two-linked-lists](https://github.com/abdullahvallanchira762-cyber/LeetCode-s/tree/master/0160-intersection-of-two-linked-lists) |
+| [0217-contains-duplicate](https://github.com/abdullahvallanchira762-cyber/LeetCode-s/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/abdullahvallanchira762-cyber/LeetCode-s/tree/master/0242-valid-anagram) |
 | [0389-find-the-difference](https://github.com/abdullahvallanchira762-cyber/LeetCode-s/tree/master/0389-find-the-difference) |
 ## Two Pointers
@@ -69,6 +70,11 @@ This repository contains my LeetCode journey, featuring solutions to coding chal
 ## Sorting
 |  |
 | ------- |
+| [0217-contains-duplicate](https://github.com/abdullahvallanchira762-cyber/LeetCode-s/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/abdullahvallanchira762-cyber/LeetCode-s/tree/master/0242-valid-anagram) |
 | [0389-find-the-difference](https://github.com/abdullahvallanchira762-cyber/LeetCode-s/tree/master/0389-find-the-difference) |
+## Array
+|  |
+| ------- |
+| [0217-contains-duplicate](https://github.com/abdullahvallanchira762-cyber/LeetCode-s/tree/master/0217-contains-duplicate) |
 <!---LeetCode Topics End-->
