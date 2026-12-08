@@ -8,10 +8,12 @@ This repository contains my LeetCode journey, featuring solutions to coding chal
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/abdullahvallanchira762-cyber/LeetCode-s/tree/master/0021-merge-two-sorted-lists) |
 | [0160-intersection-of-two-linked-lists](https://github.com/abdullahvallanchira762-cyber/LeetCode-s/tree/master/0160-intersection-of-two-linked-lists) |
+| [0234-palindrome-linked-list](https://github.com/abdullahvallanchira762-cyber/LeetCode-s/tree/master/0234-palindrome-linked-list) |
 ## Recursion
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/abdullahvallanchira762-cyber/LeetCode-s/tree/master/0021-merge-two-sorted-lists) |
+| [0234-palindrome-linked-list](https://github.com/abdullahvallanchira762-cyber/LeetCode-s/tree/master/0234-palindrome-linked-list) |
 ## Hash Table
 |  |
 | ------- |
@@ -24,6 +26,7 @@ This repository contains my LeetCode journey, featuring solutions to coding chal
 |  |
 | ------- |
 | [0160-intersection-of-two-linked-lists](https://github.com/abdullahvallanchira762-cyber/LeetCode-s/tree/master/0160-intersection-of-two-linked-lists) |
+| [0234-palindrome-linked-list](https://github.com/abdullahvallanchira762-cyber/LeetCode-s/tree/master/0234-palindrome-linked-list) |
 ## String
 |  |
 | ------- |
@@ -55,6 +58,7 @@ This repository contains my LeetCode journey, featuring solutions to coding chal
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/abdullahvallanchira762-cyber/LeetCode-s/tree/master/0094-binary-tree-inorder-traversal) |
+| [0234-palindrome-linked-list](https://github.com/abdullahvallanchira762-cyber/LeetCode-s/tree/master/0234-palindrome-linked-list) |
 ## Tree
 |  |
 | ------- |
