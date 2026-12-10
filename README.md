@@ -45,6 +45,7 @@ This repository contains my LeetCode journey, featuring solutions to coding chal
 |  |
 | ------- |
 | [0029-divide-two-integers](https://github.com/abdullahvallanchira762-cyber/LeetCode-s/tree/master/0029-divide-two-integers) |
+| [0136-single-number](https://github.com/abdullahvallanchira762-cyber/LeetCode-s/tree/master/0136-single-number) |
 | [0389-find-the-difference](https://github.com/abdullahvallanchira762-cyber/LeetCode-s/tree/master/0389-find-the-difference) |
 ## Binary Search
 |  |
@@ -80,5 +81,6 @@ This repository contains my LeetCode journey, featuring solutions to coding chal
 ## Array
 |  |
 | ------- |
+| [0136-single-number](https://github.com/abdullahvallanchira762-cyber/LeetCode-s/tree/master/0136-single-number) |
 | [0217-contains-duplicate](https://github.com/abdullahvallanchira762-cyber/LeetCode-s/tree/master/0217-contains-duplicate) |
 <!---LeetCode Topics End-->
