@@ -43,6 +43,7 @@ This repository contains my LeetCode journey, featuring solutions to coding chal
 | [0013-roman-to-integer](https://github.com/abdullahvallanchira762-cyber/LeetCode-s/tree/master/0013-roman-to-integer) |
 | [0029-divide-two-integers](https://github.com/abdullahvallanchira762-cyber/LeetCode-s/tree/master/0029-divide-two-integers) |
 | [0069-sqrtx](https://github.com/abdullahvallanchira762-cyber/LeetCode-s/tree/master/0069-sqrtx) |
+| [0258-add-digits](https://github.com/abdullahvallanchira762-cyber/LeetCode-s/tree/master/0258-add-digits) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -85,4 +86,12 @@ This repository contains my LeetCode journey, featuring solutions to coding chal
 | ------- |
 | [0136-single-number](https://github.com/abdullahvallanchira762-cyber/LeetCode-s/tree/master/0136-single-number) |
 | [0217-contains-duplicate](https://github.com/abdullahvallanchira762-cyber/LeetCode-s/tree/master/0217-contains-duplicate) |
+## Simulation
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/abdullahvallanchira762-cyber/LeetCode-s/tree/master/0258-add-digits) |
+## Number Theory
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/abdullahvallanchira762-cyber/LeetCode-s/tree/master/0258-add-digits) |
 <!---LeetCode Topics End-->
