@@ -23,11 +23,13 @@ This repository contains my LeetCode journey, featuring solutions to coding chal
 | [0242-valid-anagram](https://github.com/abdullahvallanchira762-cyber/LeetCode-s/tree/master/0242-valid-anagram) |
 | [0290-word-pattern](https://github.com/abdullahvallanchira762-cyber/LeetCode-s/tree/master/0290-word-pattern) |
 | [0389-find-the-difference](https://github.com/abdullahvallanchira762-cyber/LeetCode-s/tree/master/0389-find-the-difference) |
+| [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/abdullahvallanchira762-cyber/LeetCode-s/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
 ## Two Pointers
 |  |
 | ------- |
 | [0160-intersection-of-two-linked-lists](https://github.com/abdullahvallanchira762-cyber/LeetCode-s/tree/master/0160-intersection-of-two-linked-lists) |
 | [0234-palindrome-linked-list](https://github.com/abdullahvallanchira762-cyber/LeetCode-s/tree/master/0234-palindrome-linked-list) |
+| [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/abdullahvallanchira762-cyber/LeetCode-s/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
 ## String
 |  |
 | ------- |
@@ -81,11 +83,13 @@ This repository contains my LeetCode journey, featuring solutions to coding chal
 | [0217-contains-duplicate](https://github.com/abdullahvallanchira762-cyber/LeetCode-s/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/abdullahvallanchira762-cyber/LeetCode-s/tree/master/0242-valid-anagram) |
 | [0389-find-the-difference](https://github.com/abdullahvallanchira762-cyber/LeetCode-s/tree/master/0389-find-the-difference) |
+| [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/abdullahvallanchira762-cyber/LeetCode-s/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
 ## Array
 |  |
 | ------- |
 | [0136-single-number](https://github.com/abdullahvallanchira762-cyber/LeetCode-s/tree/master/0136-single-number) |
 | [0217-contains-duplicate](https://github.com/abdullahvallanchira762-cyber/LeetCode-s/tree/master/0217-contains-duplicate) |
+| [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/abdullahvallanchira762-cyber/LeetCode-s/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
 ## Simulation
 |  |
 | ------- |
